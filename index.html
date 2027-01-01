@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | StudyNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"></div>
+
+  <!-- Navigation bar (the checkboxes drive the theme and mobile menu with CSS) -->
+  <header>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="index.html">🪺 StudyNest</a>
+      <label class="switch"><input type="checkbox" id="theme"> Dark</label>
+      <input type="checkbox" id="menu" aria-label="Open menu">
+      <label class="burger" for="menu">☰</label>
+      <div class="menu">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="planner.html">Daily Planner</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Your Study Space. Your Goals. Your Success.</h1>
+        <p>StudyNest keeps your study material, daily tasks and schedule in one calm place, on your phone or your computer.</p>
+        <a class="btn" href="resources.html">Explore Resources</a>
+        <a class="btn ghost" href="planner.html">Plan Your Day</a>
+      </div>
+      <!-- 3D illustration made only from HTML shapes and CSS -->
+      <div class="scene" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="clock"><i></i><i></i></div>
+        <div class="books"><div class="book"></div><div class="book"></div><div class="book"></div></div>
+        <div class="chip glass c1">📓 Lecture notes</div>
+        <div class="chip glass c2">✏️ Practice set</div>
+        <div class="chip glass c3">⏰ Study at 6 pm</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Choose StudyNest</h2>
+      <div class="grid">
+        <article class="card glass"><span class="icon">📚</span><h3>Resources together</h3><p>Notes, videos and links for five subjects.</p></article>
+        <article class="card glass"><span class="icon">🗓️</span><h3>A clear day</h3><p>See your tasks, schedule and progress at a glance.</p></article>
+        <article class="card glass"><span class="icon">📱</span><h3>Any screen</h3><p>Comfortable on mobile, tablet and desktop.</p></article>
+        <article class="card glass"><span class="icon">🌙</span><h3>Late-night friendly</h3><p>Switch to the deep navy theme when it gets dark.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>StudyNest</strong>: study resources and daily planning for students.</p>
+    <p>Hamdard University</p>
+  </footer>
+</body>
+</html>

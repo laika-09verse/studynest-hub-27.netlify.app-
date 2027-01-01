@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | StudyNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"></div>
+
+  <!-- Navigation bar (the checkboxes drive the theme and mobile menu with CSS) -->
+  <header>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="index.html">🪺 StudyNest</a>
+      <label class="switch"><input type="checkbox" id="theme"> Dark</label>
+      <input type="checkbox" id="menu" aria-label="Open menu">
+      <label class="burger" for="menu">☰</label>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="planner.html">Daily Planner</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Contact the team</h1>
+      <p>Ask a question or suggest a resource. All fields are required.</p>
+    </section>
+    <!-- Shown after the browser accepts the form -->
+    <p class="sent glass" id="sent" role="status">✅ Your details passed the checks. This demo has no server, so the message was not delivered.</p>
+    <form class="glass" action="contact.html#sent" method="get">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required minlength="2" maxlength="50" autocomplete="name" placeholder="Your full name">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+      <label for="message">Message (at least 10 characters)</label>
+      <textarea id="message" name="message" rows="5" required minlength="10" maxlength="500" placeholder="How can we help?"></textarea>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p><strong>StudyNest</strong>: study resources and daily planning for students.</p>
+    <p> Hamdard University</p>
+  </footer>
+</body>
+</html>

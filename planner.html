@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Planner | StudyNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"></div>
+
+  <!-- Navigation bar (the checkboxes drive the theme and mobile menu with CSS) -->
+  <header>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="index.html">🪺 StudyNest</a>
+      <label class="switch"><input type="checkbox" id="theme"> Dark</label>
+      <input type="checkbox" id="menu" aria-label="Open menu">
+      <label class="burger" for="menu">☰</label>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="planner.html" aria-current="page">Daily Planner</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="planner">
+    <section class="intro">
+      <h1>Daily Planner</h1>
+      <p>Tick a task to move it to Completed. Ticks reset when you refresh or leave the page.</p>
+    </section>
+    <input class="chk" type="checkbox" id="t1">
+    <input class="chk" type="checkbox" id="t2">
+    <input class="chk" type="checkbox" id="t3">
+    <input class="chk" type="checkbox" id="t4">
+    <div class="grid">
+      <section class="pending"><h2>Pending</h2>
+        <label class="task glass k1" for="t1">Revise HTML and CSS notes</label>
+        <label class="task glass k2" for="t2">Solve 10 maths questions</label>
+        <label class="task glass k3" for="t3">Read one physics chapter</label>
+        <label class="task glass k4" for="t4">Write an English paragraph</label>
+      </section>
+      <section class="done"><h2>Completed</h2>
+        <label class="task glass k1" for="t1">Revise HTML and CSS notes</label>
+        <label class="task glass k2" for="t2">Solve 10 maths questions</label>
+        <label class="task glass k3" for="t3">Read one physics chapter</label>
+        <label class="task glass k4" for="t4">Write an English paragraph</label>
+      </section>
+    </div>
+    <!-- The counter must come after the checkboxes so CSS can total them -->
+    <section class="card glass" aria-label="Progress">
+      <h2>Your progress</h2>
+      <div class="bar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <p class="count"></p>
+    </section>
+    <section class="grid">
+      <article class="card glass">
+        <h2>January 2027</h2>
+        <ol class="cal">
+          <li class="head">Mo</li><li class="head">Tu</li><li class="head">We</li><li class="head">Th</li><li class="head">Fr</li><li class="head">Sa</li><li class="head">Su</li>
+          <li></li><li></li><li></li><li></li><li class="today">1</li><li>2</li><li>3</li>
+          <li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li>
+          <li>11</li><li>12</li><li>13</li><li>14</li><li>15</li><li>16</li><li>17</li>
+          <li>18</li><li>19</li><li>20</li><li>21</li><li>22</li><li>23</li><li>24</li>
+          <li>25</li><li>26</li><li>27</li><li>28</li><li>29</li><li>30</li><li>31</li>
+        </ol>
+      </article>
+      <article class="card glass">
+        <h2>Daily schedule</h2>
+        <table>
+          <tr><th scope="col">Time</th><th scope="col">Activity</th></tr>
+          <tr><td>08:00</td><td>University classes</td></tr>
+          <tr><td>15:00</td><td>Rest and lunch</td></tr>
+          <tr><td>17:00</td><td>Assignments</td></tr>
+          <tr><td>19:00</td><td>Revision</td></tr>
+          <tr><td>21:00</td><td>Plan tomorrow</td></tr>
+        </table>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>StudyNest</strong>: study resources and daily planning for students.</p>
+    <p>Hamdard University</p>
+  </footer>
+</body>
+</html>

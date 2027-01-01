@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources | StudyNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true"></div>
+
+  <!-- Navigation bar (the checkboxes drive the theme and mobile menu with CSS) -->
+  <header>
+    <nav class="nav glass" aria-label="Main">
+      <a class="logo" href="index.html">🪺 StudyNest</a>
+      <label class="switch"><input type="checkbox" id="theme"> Dark</label>
+      <input type="checkbox" id="menu" aria-label="Open menu">
+      <label class="burger" for="menu">☰</label>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="resources.html" aria-current="page">Resources</a>
+        <a href="planner.html">Daily Planner</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Resource Library</h1>
+      <p>Choose a subject, then open its notes, videos or tools.</p>
+      <div class="filters" role="group" aria-label="Filter by subject">
+        <label class="glass"><input type="radio" name="f" id="f-all" checked> All</label>
+        <label class="glass"><input type="radio" name="f" id="f-cs"> Computer Science</label>
+        <label class="glass"><input type="radio" name="f" id="f-math"> Mathematics</label>
+        <label class="glass"><input type="radio" name="f" id="f-phy"> Physics</label>
+        <label class="glass"><input type="radio" name="f" id="f-eng"> English</label>
+        <label class="glass"><input type="radio" name="f" id="f-gen"> General Studies</label>
+      </div>
+    </section>
+    <section class="grid">
+      <article class="card glass subject cs">
+        <span class="icon">💻</span><h3>Computer Science</h3>
+        <h4>Notes</h4><a href="https://en.wikibooks.org/wiki/Subject:Computing" target="_blank" rel="noopener">Wikibooks computing</a>
+        <h4>Videos</h4><a href="https://www.youtube.com/@cs50" target="_blank" rel="noopener">CS50 lectures</a>
+        <h4>Useful Links</h4><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a>
+      </article>
+      <article class="card glass subject math">
+        <span class="icon">📐</span><h3>Mathematics</h3>
+        <h4>Notes</h4><a href="https://en.wikibooks.org/wiki/Subject:Mathematics" target="_blank" rel="noopener">Wikibooks mathematics</a>
+        <h4>Videos</h4><a href="https://www.khanacademy.org/math" target="_blank" rel="noopener">Khan Academy math</a>
+        <h4>Useful Links</h4><a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos graphing tool</a>
+      </article>
+      <article class="card glass subject phy">
+        <span class="icon">⚛️</span><h3>Physics</h3>
+        <h4>Notes</h4><a href="https://en.wikibooks.org/wiki/Subject:Physics" target="_blank" rel="noopener">Wikibooks physics</a>
+        <h4>Videos</h4><a href="https://www.khanacademy.org/science/physics" target="_blank" rel="noopener">Khan Academy physics</a>
+        <h4>Useful Links</h4><a href="https://phet.colorado.edu" target="_blank" rel="noopener">PhET simulations</a>
+      </article>
+      <article class="card glass subject eng">
+        <span class="icon">📖</span><h3>English</h3>
+        <h4>Notes</h4><a href="https://owl.purdue.edu" target="_blank" rel="noopener">Purdue writing lab</a>
+        <h4>Videos</h4><a href="https://www.youtube.com/@bbclearningenglish" target="_blank" rel="noopener">BBC Learning English</a>
+        <h4>Useful Links</h4><a href="https://dictionary.cambridge.org" target="_blank" rel="noopener">Cambridge Dictionary</a>
+      </article>
+      <article class="card glass subject gen">
+        <span class="icon">🌍</span><h3>General Studies</h3>
+        <h4>Notes</h4><a href="https://openstax.org" target="_blank" rel="noopener">OpenStax textbooks</a>
+        <h4>Videos</h4><a href="https://www.youtube.com/@crashcourse" target="_blank" rel="noopener">Crash Course</a>
+        <h4>Useful Links</h4><a href="https://www.britannica.com" target="_blank" rel="noopener">Britannica</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>StudyNest</strong>: study resources and daily planning for students.</p>
+    <p>Hamdard University</p>
+  </footer>
+</body>
+</html>
